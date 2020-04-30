@@ -1,9 +1,7 @@
-# Planning
-
-### Why Expense Elephant?
+## Why Expense Elephant?
 Our team decided to build Expense Elephant because each one of us was excited and passionate about building and implementing this app. It is easy to lose motivation especially during the end of senior year, so we picked a topic that made us excited and an app the we all could potentially use when finished. 
 
-### App Requirements
+## App Requirements
 Already implemented:
 * Track income and expenses
 * Data visualizations
@@ -13,7 +11,7 @@ Moved to future implementation:
 * Loans
 * Take pictures of receipts
 
-### Technology Stack
+## Technology Stack
 We decide on a MERN stack because we wanted experience with new technologies. 
 
 * MongoDB
