@@ -4,7 +4,7 @@
 Our team decided to build Expense Elephant because each one of us was excited and passionate about building and implementing this app. It is easy to lose motivation especially during the end of senior year, so we picked a topic that made us excited and an app the we all could potentially use when finished. 
 
 ### App Requirements
-What was implemented:
+Already implemented:
 * Track income and expenses
 * Data visualizations
 * User goals
@@ -14,7 +14,7 @@ Moved to future implementation:
 * Take pictures of receipts
 
 ### Technology Stack
-We decide on a MERN stack because we wanted to try new technologies. 
+We decide on a MERN stack because we wanted experience with new technologies. 
 
 * MongoDB
 * Express 
