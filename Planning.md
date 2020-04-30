@@ -20,3 +20,5 @@ We decide on a MERN stack because we wanted experience with new technologies.
 * Node
 
 No one in our group had used MongoDB, Express, or Node before. Someone in our group has previously used React and recommend it for its intuitive and easy structure. It was a challenge learning an entirely new stack, but in the end it was worth it. 
+
+## Tools
