@@ -45,9 +45,13 @@ Expense Elephant is a budgeting app which can be used to track income, categoriz
 * Authentication
 
 
+# Documentation
+
 
 # Future Implementation
 * Loans
+
+# Tips for Future Seniors
 
 
 
