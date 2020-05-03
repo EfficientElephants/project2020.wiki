@@ -8,4 +8,4 @@ Setting up a secure authentication system for users had been one of our major st
 * Nodemailer - send verification links
 
 ### Other
-Angular features - Routerlinks to protect certain routes. Only users that are logged in can access the app otherwise they are directed to the login page. 
+React features - Private routes to protect certain routes from non-users. Only users that are logged in can access the app otherwise they are directed to the login page. 
