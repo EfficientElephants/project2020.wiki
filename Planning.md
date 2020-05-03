@@ -19,7 +19,8 @@ No one in our group had used MongoDB, Express, or Node. One person in our group 
 * Mocha, Selenium, and Cucumber for testing
 
 ## App Requirements
-We made a list of as many requirements that we could think of knowing we would not implement them all. 
+We made a list of as many requirements that we could think of knowing we would not implement them all. We prioritized our requirements by what we thought we could get done with the time allotted. 
+
 Already implemented:
 * Track income and expenses
 * Data visualizations
