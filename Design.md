@@ -3,6 +3,7 @@ Expense Elephant is a budgeting app which can be used to track income, categoriz
 
 ## Project Colors
 **Expense Elephant Primary Green:** `#00AD79`
+<br/>
 **Expense Elephant Forest Green:** `#007A56`
 
 ## Design Tools
