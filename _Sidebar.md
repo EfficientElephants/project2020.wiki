@@ -1,4 +1,1 @@
-* Link 1
-* Link 2
-  * Sub 1
-  * Sub 2
+[Home](https://github.com/EfficientElephants/project2020/wiki)
