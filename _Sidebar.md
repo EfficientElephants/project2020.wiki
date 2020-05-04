@@ -14,4 +14,6 @@
 
 [Future Implementation](https://github.com/EfficientElephants/project2020/wiki/Future-Implementation)
 
+[Project Contributions](https://github.com/EfficientElephants/project2020/wiki/Project-Contributions)
+
 [Tips and Tricks for Future Seniors](https://github.com/EfficientElephants/project2020/wiki/Tips-and-tricks-for-Future-Seniors)
