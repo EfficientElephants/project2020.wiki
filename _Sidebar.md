@@ -9,3 +9,7 @@
 [Design](https://github.com/EfficientElephants/project2020/wiki/Design)
 
 [Security](https://github.com/EfficientElephants/project2020/wiki/Security)
+
+[Testing](https://github.com/EfficientElephants/project2020/wiki/Testing)
+
+[Future Implementation](https://github.com/EfficientElephants/project2020/wiki/Future-Implementation)
