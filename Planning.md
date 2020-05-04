@@ -27,5 +27,8 @@ Already implemented:
 * User goals
 
 Moved to future implementation:
-* Loans
-* Take pictures of receipts
+* Loan tracker
+* Scrub receipts
+* User specific budgeting categories
+* Blog
+
