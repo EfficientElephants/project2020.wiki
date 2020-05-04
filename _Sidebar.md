@@ -6,3 +6,6 @@
 
 [Continuous Integration and Deployment](https://github.com/EfficientElephants/project2020/wiki/Continuous-Integration-and-Deployment)
 
+[Design](https://github.com/EfficientElephants/project2020/wiki/Design)
+
+[Security](https://github.com/EfficientElephants/project2020/wiki/Security)
