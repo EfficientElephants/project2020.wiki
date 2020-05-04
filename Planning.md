@@ -21,12 +21,10 @@ No one in our group had used MongoDB, Express, or Node. One person in our group 
 ## App Requirements
 We made a list of as many requirements that we could think of knowing we would not implement them all. We prioritized our requirements by what we thought we could get done with the time allotted. 
 
-Already implemented:
 * Track income and expenses
 * Data visualizations
+* Interactive dashboard
 * User goals
-
-Moved to future implementation:
 * Loan tracker
 * Scrub receipts
 * User specific budgeting categories
